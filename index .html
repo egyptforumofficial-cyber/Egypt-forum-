@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منتدى مصر 2026 | خطوة للحاضر ونظرة نحو المستقبل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    :root {
+      --navy-dark: #131E3A;
+      --navy-night: #0A1020;
+      --gold-royal: #D4AF37;
+      --gold-light: #F0D27A;
+      --green-dev: #2A6F54;
+      --ivory-bg: #FAF8F5;
+      --white: #FFFFFF;
+      --text-main: #1A2238;
+      --text-muted: #5A647E;
+      --border-soft: rgba(19, 30, 58, 0.1);
+      --shadow-card: 0 10px 30px rgba(19, 30, 58, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--ivory-bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(10, 16, 32, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.28);
+      padding: 0.7rem 5%;
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .brand-title {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+
+    .brand-title strong {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .brand-title span {
+      font-size: 0.72rem;
+      color: var(--gold-royal);
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    nav a {
+      color: #E6ECF8;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: color 0.25s;
+    }
+
+    nav a:hover {
+      color: var(--gold-royal);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .social-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      color: var(--gold-light);
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .social-icon:hover {
+      background: var(--gold-royal);
+      color: var(--navy-night);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section with Dark Night Sky & Modern Buildings */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 50% 20%, #19284C 0%, #0E172E 52%, #080D1B 100%);
+      color: var(--white);
+      padding: 4.5rem 5% 6.5rem;
+      text-align: center;
+      overflow: hidden;
+      border-bottom: 4px solid var(--gold-royal);
+    }
+
+    .hero-skyline {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 290px;
+      pointer-events: none;
+      opacity: 0.55;
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .logo-card {
+      background: rgba(255, 255, 255, 0.97);
+      border-radius: 22px;
+      padding: 1.35rem 2rem;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      border: 2px solid var(--gold-royal);
+      margin-bottom: 1.75rem;
+    }
+
+    .slogan-pill {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid var(--gold-royal);
+      color: var(--gold-light);
+      padding: 0.4rem 1.3rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-weight: 900;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.5px;
+    }
+
+    .hero p.subtitle {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: #D4DEF2;
+      max-width: 740px;
+      margin: 0 auto 1.75rem;
+    }
+
+    .meta-badges {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .meta-badge {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 0.55rem 1.15rem;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #F4F7FC;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.75rem;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-gold {
+      background: var(--gold-royal);
+      color: var(--navy-night);
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-green {
+      background: var(--green-dev);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(42, 111, 84, 0.35);
+    }
+
+    .btn-green:hover {
+      background: #225A44;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: var(--gold-royal);
+    }
+
+    /* Sections */
+    section {
+      padding: 4.5rem 5%;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2.75rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: rgba(42, 111, 84, 0.12);
+      color: var(--green-dev);
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 0.3rem 1rem;
+      border-radius: 50px;
+      margin-bottom: 0.6rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      color: var(--navy-dark);
+      font-weight: 900;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    /* About & Participating Groups */
+    .about-banner {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: var(--shadow-card);
+      border-right: 6px solid var(--gold-royal);
+      margin-bottom: 2rem;
+    }
+
+    .about-banner p {
+      font-size: 1.05rem;
+      color: var(--navy-dark);
+      font-weight: 600;
+    }
+
+    .groups-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .group-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 1.4rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      transition: transform 0.25s;
+    }
+
+    .group-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-royal);
+    }
+
+    .group-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--navy-dark);
+      color: var(--gold-royal);
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.1rem;
+    }
+
+    /* Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .pillar-card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-card);
+      border-top: 4px solid var(--green-dev);
+    }
+
+    .pillar-card:nth-child(even) {
+      border-top-color: var(--gold-royal);
+    }
+
+    .pillar-card h3 {
+      color: var(--navy-dark);
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+    }
+
+    .pillar-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Leaders & Ministers */
+    .search-box {
+      max-width: 520px;
+      margin: 0 auto 2.25rem;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 0.9rem 1.25rem;
+      border-radius: 14px;
+      border: 2px solid rgba(19, 30, 58, 0.16);
+      font-family: inherit;
+      font-size: 0.98rem;
+      background: var(--white);
+      outline: none;
+      transition: border-color 0.25s;
+    }
+
+    .search-box input:focus {
+      border-color: var(--navy-dark);
+    }
+
+    .sub-heading {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+      margin: 2rem 0 1.1rem;
+      padding-right: 0.85rem;
+      border-right: 4px solid var(--green-dev);
+    }
+
+    .people-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .person-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 1.25rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border-soft);
+      transition: all 0.25s;
+    }
+
+    .person-card.top-leader {
+      background: linear-gradient(135deg, #131E3A 0%, #1C2C54 100%);
+      color: var(--white);
+      border: 1.5px solid var(--gold-royal);
+    }
+
+    .person-card h4 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 0.3rem;
+    }
+
+    .person-card.top-leader h4 {
+      color: var(--gold-light);
+    }
+
+    .person-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .person-card.top-leader p {
+      color: #DCE5F7;
+    }
+
+    /* Agenda Tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+    }
+
+    .tab-btn {
+      background: var(--white);
+      color: var(--navy-dark);
+      border: 1.5px solid rgba(19, 30, 58, 0.15);
+      padding: 0.65rem 1.2rem;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--navy-dark);
+      color: var(--gold-royal);
+      border-color: var(--navy-dark);
+    }
+
+    .agenda-box {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border-soft);
+    }
+
+    .agenda-item {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .agenda-item:last-child {
+      border-bottom: none;
+    }
+
+    .agenda-time {
+      background: rgba(212, 175, 55, 0.18);
+      color: var(--navy-dark);
+      font-weight: 800;
+      padding: 0.3rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.86rem;
+    }
+
+    /* Feedback & QR Section */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .card-panel {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border-soft);
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+      color: var(--navy-dark);
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      border: 1.5px solid rgba(19, 30, 58, 0.16);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .qr-panel {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F3F6FC 100%);
+    }
+
+    #qrcode {
+      background: var(--white);
+      padding: 14px;
+      border-radius: 16px;
+      border: 2px solid var(--gold-royal);
+      margin: 1.25rem 0;
+      display: inline-block;
+    }
+
+    .qr-url-text {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      word-break: break-all;
+      margin-bottom: 1rem;
+      max-width: 320px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-night);
+      color: #D0DAF0;
+      padding: 3rem 5% 1.75rem;
+      border-top: 4px solid var(--gold-royal);
+    }
+
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-bottom {
+      max-width: 1280px;
+      margin: 1.25rem auto 0;
+      text-align: center;
+      font-size: 0.86rem;
+      color: #9AA7C7;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+      }
+      .hero {
+        padding: 3rem 4% 5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <!-- Mini Logo SVG -->
+        <svg width="42" height="42" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="72" cy="40" r="20" fill="#D4AF37"/>
+          <path d="M52 72V22L57 18L62 22V72" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M34 72V44L46 38V72" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M68 72V38L80 46V72" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M22 72C35 92 85 92 98 72C82 78 68 76 60 66C52 76 38 78 22 72Z" stroke="#D4AF37" stroke-width="3.5" fill="#131E3A"/>
+        </svg>
+        <div class="brand-title">
+          <strong>منتدى مصر 2026</strong>
+          <span>خطوة للحاضر ونظرة نحو المستقبل</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#about">عن المنتدى</a></li>
+          <li><a href="#pillars">المحاور</a></li>
+          <li><a href="#leaders">القيادات والوزراء</a></li>
+          <li><a href="#agenda">الأجندة</a></li>
+          <li><a href="#qr-section">الباركود والتواصل</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Facebook Icon -->
+        <a href="https://www.facebook.com/share/1V81ZqFXPJ/" target="_blank" rel="noopener noreferrer" class="social-icon" title="صفحة فيسبوك منتدى مصر 2026" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+          </svg>
+        </a>
+        <!-- Instagram Icon -->
+        <a href="https://www.instagram.com/egypt__forum2026?avpt=aXVsZGNlaHZyOTM=" target="_blank" rel="noopener noreferrer" class="social-icon" title="حساب إنستجرام منتدى مصر 2026" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="max-width: 100%;">
+    <!-- Modern Illuminated Buildings Silhouette SVG -->
+    <svg class="hero-skyline" viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bldgGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#28427B" stop-opacity="0.75"/>
+          <stop offset="100%" stop-color="#080D1B" stop-opacity="0.98"/>
+        </linearGradient>
+        <linearGradient id="towerGold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.55"/>
+          <stop offset="100%" stop-color="#131E3A" stop-opacity="0.95"/>
+        </linearGradient>
+      </defs>
+      <!-- Background Skyscrapers -->
+      <rect x="40" y="130" width="75" height="190" fill="url(#bldgGrad)"/>
+      <rect x="130" y="95" width="90" height="225" fill="url(#bldgGrad)"/>
+      <polygon points="240,320 240,120 295,90 330,120 330,320" fill="url(#bldgGrad)"/>
+      <rect x="355" y="145" width="85" height="175" fill="url(#bldgGrad)"/>
+      <rect x="460" y="105" width="70" height="215" fill="url(#bldgGrad)"/>
+      <!-- Iconic Central Tower -->
+      <polygon points="685,320 702,24 720,14 738,24 755,320" fill="url(#towerGold)" stroke="#D4AF37" stroke-width="1.5"/>
+      <line x1="720" y1="14" x2="720" y2="320" stroke="#F0D27A" stroke-width="1.2" stroke-opacity="0.6"/>
+      <!-- Right Side Modern Towers -->
+      <rect x="785" y="110" width="80" height="210" fill="url(#bldgGrad)"/>
+      <polygon points="890,320 890,85 955,115 955,320" fill="url(#bldgGrad)"/>
+      <rect x="980" y="135" width="95" height="185" fill="url(#bldgGrad)"/>
+      <rect x="1100" y="90" width="85" height="230" fill="url(#bldgGrad)"/>
+      <rect x="1210" y="125" width="90" height="195" fill="url(#bldgGrad)"/>
+      <rect x="1320" y="150" width="80" height="170" fill="url(#bldgGrad)"/>
+      <!-- Architectural Window Lights -->
+      <g fill="#D4AF37" fill-opacity="0.45">
+        <rect x="150" y="115" width="6" height="12"/><rect x="170" y="115" width="6" height="12"/><rect x="190" y="115" width="6" height="12"/>
+        <rect x="150" y="145" width="6" height="12"/><rect x="170" y="145" width="6" height="12"/><rect x="190" y="145" width="6" height="12"/>
+        <rect x="475" y="125" width="6" height="14"/><rect x="495" y="125" width="6" height="14"/>
+        <rect x="805" y="130" width="6" height="14"/><rect x="825" y="130" width="6" height="14"/><rect x="845" y="130" width="6" height="14"/>
+        <rect x="1120" y="115" width="6" height="14"/><rect x="1145" y="115" width="6" height="14"/><rect x="1165" y="115" width="6" height="14"/>
+      </g>
+    </svg>
+
+    <div class="hero-content">
+      <!-- Official Logo Card -->
+      <div class="logo-card">
+        <svg width="240" height="185" viewBox="0 0 320 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Sun & Rays -->
+          <circle cx="192" cy="68" r="32" fill="#E2A928"/>
+          <path d="M156 50C165 34 184 26 203 29" stroke="#E2A928" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M148 44C160 24 185 15 208 20" stroke="#E2A928" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="192" y1="6" x2="192" y2="16" stroke="#E2A928" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="216" y1="12" x2="211" y2="21" stroke="#E2A928" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="234" y1="28" x2="226" y2="34" stroke="#E2A928" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="243" y1="50" x2="233" y2="52" stroke="#E2A928" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="242" y1="73" x2="232" y2="71" stroke="#E2A928" stroke-width="3.2" stroke-linecap="round"/>
+
+          <!-- Modern Buildings & Iconic Tower -->
+          <path d="M98 122V86L122 76V115" stroke="#131E3A" stroke-width="4" stroke-linejoin="round" fill="#FFFFFF"/>
+          <path d="M126 118L135 24H143L152 118" stroke="#131E3A" stroke-width="4" stroke-linejoin="round" fill="#FFFFFF"/>
+          <path d="M139 24V112" stroke="#131E3A" stroke-width="3"/>
+          <path d="M156 114V92L174 84V112" stroke="#131E3A" stroke-width="4" stroke-linejoin="round" fill="#FFFFFF"/>
+          <path d="M174 114V68L202 82V116" stroke="#131E3A" stroke-width="4" stroke-linejoin="round" fill="#FFFFFF"/>
+          <path d="M202 118V92L222 100V122" stroke="#131E3A" stroke-width="4" stroke-linejoin="round" fill="#FFFFFF"/>
+
+          <!-- Lotus Petals -->
+          <path d="M160 156C144 138 144 112 160 94C176 112 176 138 160 156Z" fill="#FFFFFF" stroke="#131E3A" stroke-width="4"/>
+          <path d="M160 156C134 146 118 124 122 100C144 106 158 128 160 156Z" fill="#FFFFFF" stroke="#131E3A" stroke-width="4"/>
+          <path d="M160 156C186 146 202 124 198 100C176 106 162 128 160 156Z" fill="#FFFFFF" stroke="#131E3A" stroke-width="4"/>
+          <path d="M160 156C124 156 96 138 88 112C116 112 142 128 160 156Z" fill="#FFFFFF" stroke="#131E3A" stroke-width="4"/>
+          <path d="M160 156C196 156 224 138 232 112C204 112 178 128 160 156Z" fill="#FFFFFF" stroke="#131E3A" stroke-width="4"/>
+          <path d="M135 122C146 132 154 144 160 156C166 144 174 132 185 122" stroke="#E2A928" stroke-width="3.5" stroke-linecap="round"/>
+
+          <!-- Text inside Logo -->
+          <text x="160" y="186" text-anchor="middle" font-family="Cairo, sans-serif" font-weight="900" font-size="25" fill="#131E3A">منتدى مصر 2026</text>
+          <text x="160" y="210" text-anchor="middle" font-family="Cairo, sans-serif" font-weight="800" font-size="16" fill="#131E3A">EGYPT FORUM <tspan fill="#E2A928">2026</tspan></text>
+          <line x1="25" y1="228" x2="55" y2="228" stroke="#E2A928" stroke-width="2.5"/>
+          <text x="160" y="233" text-anchor="middle" font-family="Cairo, sans-serif" font-weight="700" font-size="13.5" fill="#E2A928">خطوة للحاضر ونظرة نحو المستقبل</text>
+          <line x1="265" y1="228" x2="295" y2="228" stroke="#E2A928" stroke-width="2.5"/>
+        </svg>
+      </div>
+
+      <div class="slogan-pill">خطوة للحاضر ونظرة نحو المستقبل</div>
+      <h1>منتدى مصر 2026</h1>
+      <p class="subtitle">
+        منصة الحوار الوطني والتنموي الشامل لرسم ملامح الجمهورية الجديدة، وبناء جسور التواصل بين القيادة وصناع القرار والخبراء وكافة أطياف المجتمع المصري.
+      </p>
+
+      <div class="meta-badges">
+        <span class="meta-badge">📅 19 – 24 أكتوبر 2026</span>
+        <span class="meta-badge">📍 فندق سانت ريجيس – العاصمة الإدارية الجديدة</span>
+        <span class="meta-badge">🇪🇬 برعاية فخامة رئيس الجمهورية</span>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#leaders" class="btn btn-gold">استعراض القيادات والوزراء</a>
+        <a href="https://egyptforum.gov.eg" target="_blank" rel="noopener noreferrer" class="btn btn-green">الموقع الرسمي للمنتدى ↗</a>
+        <a href="#qr-section" class="btn btn-outline">رمز QR Code للموقع</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Participants -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-tag">الرؤية والمشاركون</span>
+      <h2>عن منتدى مصر 2026</h2>
+      <p>تحت رعاية فخامة الرئيس عبد الفتاح السيسي، وبتوقيع ومبادرة رئاسة مجلس الوزراء</p>
+    </div>
+
+    <div class="about-banner">
+      <p>
+        يجمع «منتدى مصر 2026» نخبة من القيادات التنفيذية والتشريعية والخبراء وأبناء الوطن، حيث تجتمع كل طاقة شعبية في الفكر والصورة المنشورة إعلامياً، ثم تُوثّق وتُقدّم في أبهى صورة لتعزيز مسيرة التنمية المستدامة وبناء المستقبل.
+      </p>
+    </div>
+
+    <div class="groups-grid">
+      <div class="group-card">
+        <div class="group-num">1</div>
+        <strong>الشخصيات الحكومية والوزراء</strong>
+      </div>
+      <div class="group-card">
+        <div class="group-num">2</div>
+        <strong>الأكاديميون والباحثون</strong>
+      </div>
+      <div class="group-card">
+        <div class="group-num">3</div>
+        <strong>الخبراء والمتخصصون</strong>
+      </div>
+      <div class="group-card">
+        <div class="group-num">4</div>
+        <strong>ممثلو المؤسسات والهيئات</strong>
+      </div>
+      <div class="group-card">
+        <div class="group-num">5</div>
+        <strong>أعضاء مجلسي النواب والشيوخ والشخصيات العامة</strong>
+      </div>
+      <div class="group-card">
+        <div class="group-num">6</div>
+        <strong>المشاركون في الجلسات النقاشية</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pillars -->
+  <section id="pillars" style="background: rgba(19, 30, 58, 0.03); max-width: 100%;">
+    <div style="max-width: 1280px; margin: 0 auto;">
+      <div class="section-header">
+        <span class="section-tag">محاور العمل</span>
+        <h2>المحاور الرئيسية للمنتدى</h2>
+        <p>أربعة مسارات استراتيجية متكاملة تجمع بين الحاضر والمستقبل</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <h3>الاقتصاد والاستثمار والتنافسية</h3>
+          <p>تحفيز بيئة الأعمال، جذب الاستثمارات المحلية والأجنبية، وتوطين الصناعة والتكنولوجيا المتقدمة.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>التنمية المستدامة والتحول الأخضر</h3>
+          <p>مشروعات الطاقة المتجددة، إدارة الموارد المائية، والتخطيط العمراني الذكي للمدن الجديدة.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>بناء الإنسان والعدالة الاجتماعية</h3>
+          <p>تطوير منظومتي الصحة والتعليم، وتمكين الشباب والمرأة، وتعزيز برامج الحماية الاجتماعية.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>الحوكمة والتحول الرقمي</h3>
+          <p>تحديث الجهاز الإداري، وتطوير البنية التحتية الرقمية، وترسيخ الشفافية وكفاءة الخدمات.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leaders & Ministers -->
+  <section id="leaders">
+    <div class="section-header">
+      <span class="section-tag">الحضور الرسمي</span>
+      <h2>القيادات والوزراء المشاركون</h2>
+      <p>قائمة الشخصيات الرسمية والوزراء وأعضاء الحكومة المشاركين في افتتاح وجلسات المنتدى</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="leaderSearch" placeholder="ابحث بالاسم أو المنصب الوزاري..." onkeyup="filterPeople()" />
+    </div>
+
+    <h3 class="sub-heading">القيادات الرسمية للدولة</h3>
+    <div class="people-grid" id="topLeadersGrid">
+      <div class="person-card top-leader">
+        <h4>الرئيس عبد الفتاح السيسي</h4>
+        <p>رئيس الجمهورية</p>
+      </div>
+      <div class="person-card top-leader">
+        <h4>الدكتور مصطفى مدبولي</h4>
+        <p>رئيس مجلس الوزراء</p>
+      </div>
+      <div class="person-card top-leader">
+        <h4>المستشار هشام بدوي</h4>
+        <p>رئيس مجلس النواب</p>
+      </div>
+      <div class="person-card top-leader">
+        <h4>المستشار عصام الدين فريد</h4>
+        <p>رئيس مجلس الشيوخ</p>
+      </div>
+      <div class="person-card top-leader">
+        <h4>الدكتور حسين عيسى</h4>
+        <p>نائب رئيس مجلس الوزراء للشئون الاقتصادية</p>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">الوزراء وأعضاء الحكومة</h3>
+    <div class="people-grid" id="ministersGrid">
+      <div class="person-card"><h4>أحمد كجوك</h4><p>وزير المالية</p></div>
+      <div class="person-card"><h4>الدكتور أحمد رستم</h4><p>وزير التخطيط والتنمية الاقتصادية</p></div>
+      <div class="person-card"><h4>الدكتور محمد فريد صالح</h4><p>وزير الاستثمار والتجارة الخارجية</p></div>
+      <div class="person-card"><h4>الدكتور شريف فاروق</h4><p>وزير التموين والتجارة الداخلية</p></div>
+      <div class="person-card"><h4>الدكتورة مايا مرسي</h4><p>وزيرة التضامن الاجتماعي</p></div>
+      <div class="person-card"><h4>الدكتور خالد عبد الغفار</h4><p>وزير الصحة والسكان</p></div>
+      <div class="person-card"><h4>الفريق مهندس كامل الوزير</h4><p>وزير النقل</p></div>
+      <div class="person-card"><h4>المهندسة راندة المنشاوي</h4><p>وزيرة الإسكان والمرافق والمجتمعات العمرانية</p></div>
+      <div class="person-card"><h4>الدكتورة منال عوض</h4><p>وزيرة التنمية المحلية والبيئة</p></div>
+      <div class="person-card"><h4>اللواء محمود توفيق</h4><p>وزير الداخلية</p></div>
+      <div class="person-card"><h4>الدكتور بدر عبد العاطي</h4><p>وزير الخارجية</p></div>
+      <div class="person-card"><h4>الدكتور محمود عصمت</h4><p>وزير الكهرباء والطاقة المتجددة</p></div>
+      <div class="person-card"><h4>المهندس كريم بدوي</h4><p>وزير البترول والثروة المعدنية</p></div>
+      <div class="person-card"><h4>شريف فتحي</h4><p>وزير السياحة والآثار</p></div>
+      <div class="person-card"><h4>الدكتور سامح الحفني</h4><p>وزير الطيران المدني</p></div>
+      <div class="person-card"><h4>حسن رداد</h4><p>وزير العمل</p></div>
+      <div class="person-card"><h4>علاء فاروق</h4><p>وزير الزراعة واستصلاح الأراضي</p></div>
+      <div class="person-card"><h4>الدكتور هاني سويلم</h4><p>وزير الموارد المائية والري</p></div>
+      <div class="person-card"><h4>الدكتور أسامة الأزهري</h4><p>وزير الأوقاف</p></div>
+      <div class="person-card"><h4>ضياء رشوان</h4><p>وزير الدولة للإعلام</p></div>
+      <div class="person-card"><h4>جوهر نبيل</h4><p>وزير الشباب والرياضة</p></div>
+    </div>
+  </section>
+
+  <!-- Interactive Agenda -->
+  <section id="agenda">
+    <div class="section-header">
+      <span class="section-tag">البرنامج الزمني</span>
+      <h2>أجندة فعاليات المنتدى (19 – 24 أكتوبر 2026)</h2>
+      <p>اختر اليوم لاستعراض الجلسات النقاشية وورش العمل الرئيسية</p>
+    </div>
+
+    <div class="tabs" id="agendaTabs">
+      <button class="tab-btn active" onclick="showDay(0, this)">اليوم 1 (19 أكتوبر)</button>
+      <button class="tab-btn" onclick="showDay(1, this)">اليوم 2 (20 أكتوبر)</button>
+      <button class="tab-btn" onclick="showDay(2, this)">اليوم 3 (21 أكتوبر)</button>
+      <button class="tab-btn" onclick="showDay(3, this)">اليوم 4 (22 أكتوبر)</button>
+      <button class="tab-btn" onclick="showDay(4, this)">اليوم 5 (23 أكتوبر)</button>
+      <button class="tab-btn" onclick="showDay(5, this)">اليوم 6 (24 أكتوبر)</button>
+    </div>
+
+    <div class="agenda-box" id="agendaContent"></div>
+  </section>
+
+  <!-- Feedback & QR Code -->
+  <section id="qr-section">
+    <div class="two-col">
+      <!-- Feedback Form -->
+      <div class="card-panel">
+        <span class="section-tag">تفاعل معنا</span>
+        <h3 style="font-size: 1.45rem; color: var(--navy-dark); margin: 0.4rem 0 1rem;">شارك برأيك ومقترحاتك</h3>
+        <form onsubmit="submitFeedback(event)">
+          <div class="form-group">
+            <label for="userName">الاسم الكامل</label>
+            <input type="text" id="userName" required placeholder="أدخل اسمك..." />
+          </div>
+          <div class="form-group">
+            <label for="userRole">الصفة / الجهة</label>
+            <input type="text" id="userRole" placeholder="باحث، طالب، ممثل هيئة..." />
+          </div>
+          <div class="form-group">
+            <label for="userMsg">مقترحك أو رسالتك للمنتدى</label>
+            <textarea id="userMsg" rows="3" required placeholder="اكتب مقترحك هنا..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-green" style="width: 100%;">إرسال المشاركة</button>
+          <p id="feedbackSuccess" style="display:none; color: var(--green-dev); font-weight: 700; margin-top: 0.8rem; text-align: center;">
+            ✅ تم تسجيل مقترحك بنجاح! شكراً لمساهمتك في منتدى مصر 2026.
+          </p>
+        </form>
+      </div>
+
+      <!-- QR Code & Official Links -->
+      <div class="card-panel qr-panel">
+        <span class="section-tag">مشاركة سريعة</span>
+        <h3 style="font-size: 1.45rem; color: var(--navy-dark); margin-top: 0.4rem;">رمز QR Code للموقع</h3>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.25rem;">
+          امسح الكود بالكاميرا لفتح هذا الموقع مباشرة على أي هاتف
+        </p>
+
+        <div id="qrcode"></div>
+        <div class="qr-url-text" id="qrUrlLabel"></div>
+
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center;">
+          <button type="button" onclick="downloadQR()" class="btn btn-gold">تحميل صورة QR Code</button>
+          <a href="https://egyptforum.gov.eg" target="_blank" rel="noopener noreferrer" class="btn btn-green">الموقع الرسمي ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong style="font-size: 1.25rem; color: var(--white);">منتدى مصر 2026</strong>
+        <p style="color: var(--gold-royal); font-weight: 700; font-size: 0.92rem;">خطوة للحاضر ونظرة نحو المستقبل</p>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap;">
+        <a href="https://egyptforum.gov.eg" target="_blank" rel="noopener noreferrer" style="color: var(--gold-light); font-weight: 700; text-decoration: none;">
+          الموقع الرسمي لمنتدى مصر 2026 ↗
+        </a>
+        <a href="https://www.facebook.com/share/1V81ZqFXPJ/" target="_blank" rel="noopener noreferrer" class="social-icon" title="فيسبوك" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/egypt__forum2026?avpt=aXVsZGNlaHZyOTM=" target="_blank" rel="noopener noreferrer" class="social-icon" title="إنستجرام" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 منتدى مصر 2026 — جميع الحقوق محفوظة
+    </div>
+  </footer>
+
+  <script>
+    // Agenda Data
+    const agendaDays = [
+      [
+        { time: "10:00 ص – 11:30 ص", title: "الجلسة الافتتاحية الرسمية لمنتدى مصر 2026", desc: "كلمات الافتتاح واستعراض الرؤية الوطنية الشاملة: خطوة للحاضر ونظرة نحو المستقبل." },
+        { time: "12:30 م – 02:30 م", title: "جلسة السياسات الاقتصادية الكلية", desc: "مناقشة آفاق النمو الاقتصادي والاستثمار بمشاركة المجموعة الاقتصادية." }
+      ],
+      [
+        { time: "10:00 ص – 12:00 م", title: "التنمية العمرانية والمدن الذكية", desc: "استعراض إنجازات البنية التحتية والنقل والمجتمعات العمرانية الجديدة." },
+        { time: "01:00 م – 03:00 م", title: "التحول الأخضر والطاقة المتجددة", desc: "استراتيجيات الطاقة النظيفة والإدارة المستدامة للموارد المائية والزراعية." }
+      ],
+      [
+        { time: "10:30 ص – 12:30 م", title: "بناء الإنسان المصري: الصحة والتعليم", desc: "تطوير الخدمات الصحية والبحث العلمي والابتكار الأكاديمي." },
+        { time: "01:30 م – 03:30 م", title: "تمكين الشباب والرياضة والثقافة", desc: "دور الشباب في صناعة المستقبل وتعزيز الهوية الوطنية." }
+      ],
+      [
+        { time: "10:00 ص – 12:00 م", title: "التحول الرقمي وحوكمة الخدمات", desc: "تحديث الجهاز الإداري وتطبيقات الذكاء الاصطناعي في الخدمات الحكومية." },
+        { time: "01:00 م – 03:00 م", title: "التجارة الخارجية وتوطين الصناعة", desc: "آليات دعم الصادرات المصرية وتعزيز الشراكات الدولية." }
+      ],
+      [
+        { time: "10:30 ص – 12:30 م", title: "الحوار المجتمعي والإعلام التنموي", desc: "جلسة نقاشية مفتوحة بمشاركة أعضاء مجلسي النواب والشيوخ والإعلاميين." },
+        { time: "01:30 م – 03:30 م", title: "السياحة والآثار والطيران المدني", desc: "تعظيم المقومات السياحية المصرية وربطها بشبكات الطيران العالمية." }
+      ],
+      [
+        { time: "11:00 ص – 01:00 م", title: "صياغة التوصيات النهائية ووثيقة المنتدى", desc: "مراجعة مخرجات اللجان والجلسات النقاشية للأيام الستة." },
+        { time: "02:00 م – 03:30 م", title: "الجلسة الختامية وإعلان توصيات منتدى مصر 2026", desc: "إعلان التوصيات الرسمية وخارطة الطريق التنفيذية." }
+      ]
+    ];
+
+    function showDay(index, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      const container = document.getElementById('agendaContent');
+      container.innerHTML = agendaDays[index].map(item => `
+        <div class="agenda-item">
+          <div>
+            <h4 style="color: var(--navy-dark); font-size: 1.08rem; margin-bottom: 0.25rem;">${item.title}</h4>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">${item.desc}</p>
+          </div>
+          <span class="agenda-time">${item.time}</span>
+        </div>
+      `).join('');
+    }
+
+    // Search Filter
+    function filterPeople() {
+      const q = document.getElementById('leaderSearch').value.trim().toLowerCase();
+      document.querySelectorAll('.person-card').forEach(card => {
+        const text = card.innerText.toLowerCase();
+        card.style.display = text.includes(q) ? 'block' : 'none';
+      });
+    }
+
+    // Feedback Submit
+    function submitFeedback(e) {
+      e.preventDefault();
+      document.getElementById('feedbackSuccess').style.display = 'block';
+      e.target.reset();
+    }
+
+    // Generate QR Code for the website's own URL
+    const siteUrl = window.location.href;
+    document.getElementById('qrUrlLabel').textContent = siteUrl;
+
+    new QRCode(document.getElementById("qrcode"), {
+      text: siteUrl,
+      width: 180,
+      height: 180,
+      colorDark: "#131E3A",
+      colorLight: "#FFFFFF",
+      correctLevel: QRCode.CorrectLevel.H
+    });
+
+    function downloadQR() {
+      const qrCanvas = document.querySelector('#qrcode canvas');
+      const qrImg = document.querySelector('#qrcode img');
+      const link = document.createElement('a');
+      link.download = 'QR-Egypt-Forum-2026.png';
+      if (qrCanvas) {
+        link.href = qrCanvas.toDataURL('image/png');
+        link.click();
+      } else if (qrImg && qrImg.src) {
+        link.href = qrImg.src;
+        link.click();
+      }
+    }
+
+    // Init first day
+    showDay(0, document.querySelector('.tab-btn'));
+  </script>
+</body>
+</html>
